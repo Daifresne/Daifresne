@@ -35,6 +35,7 @@
 - 📝 **[Daifresne Blog](https://www.daifresne.top)** — 项目记录、电赛笔记，以及各种折腾过的东西。
 - 🏆 **[TI 杯 · 1w3 的故事](https://daifresne.github.io/a-story-about-ti-1w3/)** — 关于备赛的一段单页故事。
 - 🔥 **[七宗罪 · The Seven Deadly Sins](https://daifresne.github.io/seven-deadly-sins/)** — 一个带口令的暗黑风互动网页。
+- 🧾 **[UIT 历届成员名单](https://github.com/Daifresne/uit-members)** — 从 2007 到现在，一棒一棒传下来的成员名册。
 
 ## 📮 找到我
 
