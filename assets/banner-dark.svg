@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Daifresne — 嵌入式 / 硬件设计">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0E1F16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.84" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#3FB950" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3FB950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#8B949E" opacity="0.42"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="300" rx="24"/></clipPath>
+    <style>
+      .name { font-family: 'SF Pro Display', 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 88px; letter-spacing: -2px; }
+      .eyebrow { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; font-size: 14.5px; letter-spacing: 3.2px; }
+      .tagline { font-family: 'SF Pro Text', 'Inter', 'Segoe UI', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; font-weight: 500; font-size: 25px; }
+      .mono { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; font-size: 15.5px; }
+      .chip-label { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 3.4px; }
+      .part { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 1.4px; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect x="690" width="510" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <!-- decorative corner brackets -->
+    <path d="M 1138 22 H 1170 Q 1180 22 1180 32 V 50" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+    <path d="M 1180 250 V 268 Q 1180 278 1170 278 H 1138" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="round" opacity="0.28"/>
+
+    <!-- pcb illustration -->
+    <polyline points="1108,100 1132,100 1156,76 1180,76" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1180" cy="76" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1180" cy="76" r="1.5" fill="#3FB950"/>
+    <polyline points="1108,125 1160,125" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1164" cy="125" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1164" cy="125" r="1.5" fill="#3FB950"/>
+    <polyline points="1108,150 1128,150 1152,174 1182,174" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1182" cy="174" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1182" cy="174" r="1.5" fill="#3FB950"/>
+    <polyline points="1108,175 1138,175 1158,155 1172,155" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1176" cy="155" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1176" cy="155" r="1.5" fill="#3FB950"/>
+    <polyline points="1108,200 1120,200 1144,224 1164,224" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1168" cy="224" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1168" cy="224" r="1.5" fill="#3FB950"/>
+    <polyline points="966,54 966,42 950,26 938,26" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="934" cy="26" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="934" cy="26" r="1.5" fill="#3FB950"/>
+    <polyline points="992,54 992,32" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="992" cy="28" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="992" cy="28" r="1.5" fill="#3FB950"/>
+    <polyline points="1018,54 1018,44 1036,26 1050,26" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1054" cy="26" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1054" cy="26" r="1.5" fill="#3FB950"/>
+    <polyline points="1044,54 1044,36 1060,20" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1062" cy="18" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1062" cy="18" r="1.5" fill="#3FB950"/>
+    <polyline points="1070,54 1070,46 1090,26 1114,26" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1118" cy="26" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1118" cy="26" r="1.5" fill="#3FB950"/>
+    <polyline points="966,252 966,264 948,282 932,282" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="928" cy="282" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="928" cy="282" r="1.5" fill="#3FB950"/>
+    <polyline points="992,252 992,272" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="992" cy="276" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="992" cy="276" r="1.5" fill="#3FB950"/>
+    <polyline points="1018,252 1018,266 1036,284 1056,284" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1060" cy="284" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1060" cy="284" r="1.5" fill="#3FB950"/>
+    <polyline points="1044,252 1044,276" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1044" cy="280" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1044" cy="280" r="1.5" fill="#3FB950"/>
+    <polyline points="1070,252 1070,260 1090,280 1118,280" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="1122" cy="280" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="1122" cy="280" r="1.5" fill="#3FB950"/>
+    <polyline points="906,100 892,100" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="888" cy="100" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="888" cy="100" r="1.5" fill="#3FB950"/>
+    <polyline points="906,125 884,125 866,107 840,107" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="836" cy="107" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="836" cy="107" r="1.5" fill="#3FB950"/>
+    <polyline points="906,150 888,150" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="884" cy="150" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="884" cy="150" r="1.5" fill="#3FB950"/>
+    <polyline points="906,175 878,175 858,195 824,195" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="820" cy="195" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="820" cy="195" r="1.5" fill="#3FB950"/>
+    <polyline points="906,200 894,200" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <circle cx="890" cy="200" r="4.6" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+    <circle cx="890" cy="200" r="1.5" fill="#3FB950"/>
+    
+    <g opacity="0.75">
+      <rect x="864" y="60" width="30" height="10" rx="2" fill="#161B22" stroke="#3FB950" stroke-width="1.3"/>
+      <rect x="870" y="60" width="5" height="10" fill="#3FB950" opacity="0.75"/>
+      <rect x="884" y="60" width="5" height="10" fill="#3FB950" opacity="0.75"/>
+      <rect x="1152" y="40" width="30" height="10" rx="2" fill="#161B22" stroke="#3FB950" stroke-width="1.3"/>
+      <rect x="1158" y="40" width="5" height="10" fill="#3FB950" opacity="0.75"/>
+      <rect x="1172" y="40" width="5" height="10" fill="#3FB950" opacity="0.75"/>
+      <rect x="1128" y="238" width="30" height="10" rx="2" fill="#161B22" stroke="#3FB950" stroke-width="1.3"/>
+      <rect x="1134" y="238" width="5" height="10" fill="#3FB950" opacity="0.75"/>
+      <rect x="1148" y="238" width="5" height="10" fill="#3FB950" opacity="0.75"/>
+    </g>
+    <rect x="906" y="97" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="906" y="122" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="906" y="147" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="906" y="172" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="906" y="197" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1084" y="97" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1084" y="122" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1084" y="147" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1084" y="172" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1084" y="197" width="24" height="6" rx="3" fill="#3FB950" opacity="0.82"/><rect x="963" y="54" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="989" y="54" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1015" y="54" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1041" y="54" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1067" y="54" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="963" y="228" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="989" y="228" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1015" y="228" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1041" y="228" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/><rect x="1067" y="228" width="6" height="24" rx="3" fill="#3FB950" opacity="0.82"/>
+    <rect x="930" y="78" width="154" height="150" rx="18" fill="#161B22" stroke="#3FB950" stroke-width="2"/>
+    <rect x="943" y="91" width="128" height="124" rx="10" fill="none" stroke="#3FB950" stroke-width="1" opacity="0.25"/>
+    <circle cx="954" cy="102" r="3" fill="#3FB950" opacity="0.85"/>
+    <text x="1007.0" y="184" text-anchor="middle" fill="#3FB950" style="font-family:'SF Pro Display','Inter','Segoe UI',system-ui,sans-serif;font-weight:800;font-size:76px;">D</text>
+    <text x="1007.0" y="208" text-anchor="middle" fill="#3FB950" class="chip-label" opacity="0.85">TSGP · 01</text>
+    <text x="922" y="70" text-anchor="end" fill="#6E7681" class="part">U1</text>
+    <text x="852" y="78" text-anchor="end" fill="#6E7681" class="part">R1</text>
+    
+    <!-- copy -->
+    <rect x="58" y="52" width="10" height="10" rx="2.5" fill="#3FB950"/>
+    <text x="79" y="62.5" fill="#8B949E" class="eyebrow">TSGP STUDIO / EMBEDDED &amp; HARDWARE</text>
+    <text x="55" y="151" fill="#E6EDF3" class="name">Daifresne</text>
+    <rect x="60" y="175" width="52" height="3.5" rx="1.75" fill="#3FB950"/>
+    <text x="60" y="217" fill="#E6EDF3" class="tagline" opacity="0.88">嵌入式 / 硬件设计 · 电赛 / 单片机 / PCB</text>
+    <text x="60" y="259" fill="#6E7681" class="mono">github.com/Daifresne</text>
+    <circle cx="269" cy="254" r="2" fill="#6E7681"/>
+    <text x="282" y="259" fill="#6E7681" class="mono">daifresne.github.io</text>
+  </g>
+  <rect x="0.6" y="0.6" width="1198.8" height="298.8" rx="24" fill="none" stroke="#30363D" stroke-width="1.2"/>
+</svg>
